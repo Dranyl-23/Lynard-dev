@@ -3,7 +3,7 @@
  * Everything marked TODO is placeholder text — replace it with your real details.
  */
 
-import profilePhoto from '../assets/Profile.webp'
+import profilePhoto from '../assets/lanyard.png'
 import resumePdf from '../assets/Alfie-Lynard-Resume.pdf'
 import arbitrumCert from '../assets/certificate/Arbitrum-Learner.webp'
 import arbitrumBuild from '../assets/certificate/Arbitrum-Builder.webp'

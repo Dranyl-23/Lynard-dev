@@ -885,6 +885,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
   border-radius: 0.5rem;
 }
 .lanyard__photo .reveal { aspect-ratio: 1; height: 100%; }
+.lanyard__photo .reveal__layer img { object-position: center 35%; }
 .lanyard__photo .photo__placeholder { color: rgba(10, 10, 10, 0.5); }
 .lanyard__foot { padding: 0.9rem 0.15rem 0.2rem; }
 .lanyard__name {
