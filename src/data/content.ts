@@ -89,7 +89,7 @@ export const profile = {
     'I turn ideas into clean, considered digital experiences — where scalable architecture, design, and motion work together.',
   bio: [
     'I am Alfie Lynard Polacas, a Full-Stack Software & DevOps Engineer based in Digos City, Davao del Sur, currently pursuing my BS in Information Technology at Cor Jesu College while partnering with international clients to ship production web, mobile, and blockchain systems.',
-    'From architecting high-availability backend infrastructure and RESTful APIs for Navy Sharks in Australia to building AI-powered Flutter apps and on-chain governance platforms on Polygon and Stellar, I care deeply about performance, security, and craft.',
+    'From architecting high-availability backend infrastructure and RESTful APIs to building AI-powered Flutter apps and on-chain governance platforms on Polygon and Stellar, I care deeply about performance, security, and craft.',
   ],
   photo: profilePhoto as string | null,
   resumePdf,
