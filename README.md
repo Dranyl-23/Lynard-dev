@@ -158,6 +158,7 @@ An editorial, high-performance developer portfolio built with **React 19**, **Ty
 
 - **Arbitrum Learner** &mdash; HackQuest × Arbitrum (2026)
 - **Arbitrum Builder** &mdash; HackQuest × Arbitrum (2026)
+- **Software Development & Design Thinking** &mdash; DICT — Davao del Sur (2026)
 - **Rust School — Systems & Web3** &mdash; H.E.R. DAO (2026)
 - **Resource Speaker — FigmaFusion** &mdash; Cor Jesu College CCIS (2026)
 - **OpenxAI Mini App Competition** &mdash; Davao DeFi × Certifika (2025)

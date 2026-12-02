@@ -7,6 +7,7 @@ import profilePhoto from '../assets/lanyard.png'
 import resumePdf from '../assets/Alfie-Lynard-Resume.pdf'
 import arbitrumCert from '../assets/certificate/Arbitrum-Learner.webp'
 import arbitrumBuild from '../assets/certificate/Arbitrum-Builder.webp'
+import dictCert from '../assets/certificate/DICT.webp'
 import baseCert from '../assets/certificate/Base-Certificate.webp'
 import figmaFusionCert from '../assets/certificate/FigmaFusion-Cor-Jesu.webp'
 import openxaiCert from '../assets/certificate/OpenxAI-Davao-DeFi.webp'
@@ -445,6 +446,16 @@ export const certificates: CertificateItem[] = [
     description:
       'Certified developer credential awarded by HackQuest and Arbitrum for building and deploying decentralized applications on Arbitrum Nitro, implementing Stylus multi-language smart contracts (Rust & Solidity), and optimizing Layer-2 EVM scalability.',
     skills: ['Arbitrum Nitro', 'Arbitrum Stylus', 'Rust & Solidity', 'Layer-2 Rollups', 'Smart Contracts'],
+  },
+  {
+    title: 'Software Development & Design Thinking',
+    issuer: 'DICT — Davao del Sur',
+    year: '2026',
+    image: dictCert,
+    fill: 'framed',
+    description:
+      'Certificate of Attendance awarded for completing the 4-hour Information Session on Software Development and Design Thinking organized by the Department of Information and Communications Technology (DICT) Region XI — Davao del Sur & ILCDB on October 29, 2026.',
+    skills: ['Software Development', 'Design Thinking', 'Human-Centered Design', 'DICT ILCDB'],
   },
 ]
 
