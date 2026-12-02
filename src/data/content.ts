@@ -177,7 +177,7 @@ export const projects: Project[] = [
       },
     ],
     stack: ['Next.js', 'Solidity', 'Polygon', 'Express', 'MongoDB'],
-    live: 'https://chainbudget.vercel.app/',
+    live: 'https://chainbudget.cc/',
     image: chainbudgetImg,
   },
   {
