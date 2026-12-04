@@ -17,6 +17,7 @@ import nexusImg from '../assets/projects/4PS-Nexus.jpg'
 import chainbudgetImg from '../assets/projects/Chainbudget.webp'
 import navySharksImg from '../assets/projects/NavySharks.webp'
 import lemsImg from '../assets/projects/Dual-Screen College Library Workspace.webp'
+import graduationJourneyImg from '../assets/projects/Graduation-Journey.webp'
 import remindaImg from '../assets/projects/Reminda.webp'
 import reportDavaoImg from '../assets/projects/Report-Davao.webp'
 import resumePage1 from '../assets/resume/46df439d-041d-4ec6-a0d3-6ca263610121_alfie-lynard-resume-1.webp'
@@ -324,13 +325,53 @@ export const projects: Project[] = [
     stack: ['Laravel 11', 'Electron JS', 'React Native', 'PHP', 'MySQL', 'SQLite'],
     image: lemsImg,
   },
+  {
+    title: 'My Graduation Journey',
+    year: '2026',
+    category: 'Fundraising Platform',
+    description:
+      'Zero-fee personal graduation fundraising platform with direct GCash, Maya, and bank transfers, private receipt submission, manual verification, and live expense transparency.',
+    tagline: 'Zero-Fee Direct Fundraising with Live Expense Transparency',
+    overview:
+      'A self-hosted personal fundraising platform deployed on an Azure Virtual Machine with Nginx, built for direct peer-to-peer support via GCash, Maya, and Landbank InstaPay with zero platform fees. Visitors can inspect itemized graduation expenses and official receipts without creating an account, submit private transfer proofs, and track manually verified progress in real time.',
+    metrics: [
+      { label: 'Platform Fees', value: '0% Direct' },
+      { label: 'Transfer Rails', value: 'GCash · Maya · Bank' },
+      { label: 'Hosting', value: 'Azure VM · Nginx' },
+    ],
+    highlights: [
+      {
+        title: 'Zero-Fee Direct Payment Guide',
+        detail:
+          'Interactive sending-app selector dynamically generates tailored GCash, Maya, and Landbank InstaPay steps, fee ranges, and one-click copyable account details.',
+      },
+      {
+        title: 'Private Receipt Verification Pipeline',
+        detail:
+          'Account-free receipt submission (JPG, PNG, WebP, PDF) holds gifts in Awaiting Verification until manually reconciled against actual wallet or bank balances.',
+      },
+      {
+        title: 'Live Itemized Expense Ledger',
+        detail:
+          'Filterable budget breakdown comparing planned versus paid graduation costs with interactive zoomable price-proof and official receipt modals.',
+      },
+      {
+        title: 'Privacy-First Supporter Controls',
+        detail:
+          'Uploaded receipts, reference numbers, and messages stay private by default, with anonymous giving and explicit opt-in visibility for the public Supporters wall.',
+      },
+    ],
+    stack: ['Vue 3', 'Tailwind CSS', 'Azure VM', 'Nginx', 'Cloudflare R2', 'REST API'],
+    live: 'https://solicitation.lynard-dev.website/',
+    image: graduationJourneyImg,
+  },
 ]
 
 export const skillGroups: SkillGroup[] = [
   { title: 'Languages', items: ['TypeScript', 'JavaScript', 'Dart', 'PHP', 'Rust', 'Solidity'] },
   { title: 'Frontend & Mobile', items: ['React', 'Next.js', 'Flutter', 'Framer Motion', 'Tailwind CSS', 'Vue'] },
   { title: 'Backend & DB', items: ['Node.js', 'Express.js', 'Laravel', 'PostgreSQL', 'MySQL', 'MongoDB'] },
-  { title: 'DevOps & Cloud', items: ['Docker', 'GitHub Actions', 'Firebase', 'WebSockets', 'Git', 'Vercel'] },
+  { title: 'DevOps & Cloud', items: ['Docker', 'GitHub Actions', 'Azure', 'Nginx', 'Cloudflare', 'Firebase', 'WebSockets', 'Git', 'Vercel'] },
 ]
 
 export const experience: ExperienceItem[] = [

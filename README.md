@@ -150,7 +150,8 @@ An editorial, high-performance developer portfolio built with **React 19**, **Ty
 - **[Chainbudget](https://chainbudget.vercel.app/)** *(2025)* &mdash; On-Chain Organizational Treasury & Budget Governance powered by Polygon Amoy, Solidity, Express, and MongoDB.
 - **[Navy Sharks](https://www.navysharks.com/)** *(2025)* &mdash; Members-Only Luxury Lifestyle & Travel Concierge Club platform across Southeast Asia and LATAM.
 - **[Report Davao](https://report-davao.vercel.app/)** *(2024)* &mdash; Civic Incident Mapping & Community Action Platform for Davao City residents.
-- **Library Entrance & Attendance Monitoring System** *(2024)* &mdash; Dual-Screen Barcode Check-In & Real-Time Occupancy Kiosk built with Laravel, React, TypeScript, MySQL, and Pusher/Reverb WebSockets.
+- **Library Entrance & Attendance Monitoring System** *(2026)* &mdash; Dual-Screen Barcode Check-In & Real-Time Occupancy Kiosk built with Laravel 11, Electron JS, React Native, PHP, MySQL, and SQLite.
+- **[My Graduation Journey](https://solicitation.lynard-dev.website/)** *(2026)* &mdash; Zero-Fee Direct Graduation Fundraising Platform with GCash, Maya, and Bank Transfer guides, private receipt verification, and live itemized expense transparency built with Vue 3, Tailwind CSS, Azure VM, Nginx, and Cloudflare R2.
 
 ---
 

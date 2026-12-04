@@ -1,6 +1,8 @@
 import type { IconType } from 'react-icons'
 import { GrMysql } from 'react-icons/gr'
+import { VscAzure } from 'react-icons/vsc'
 import {
+  SiCloudflare,
   SiCss,
   SiDart,
   SiDocker,
@@ -18,6 +20,7 @@ import {
   SiLaravel,
   SiMongodb,
   SiNextdotjs,
+  SiNginx,
   SiNodedotjs,
   SiPhp,
   SiPolygon,
@@ -58,6 +61,9 @@ export const stackIcons: StackIconItem[] = [
   { name: 'MySQL', icon: GrMysql },
   { name: 'MongoDB', icon: SiMongodb },
   { name: 'Docker', icon: SiDocker },
+  { name: 'Azure', icon: VscAzure },
+  { name: 'Nginx', icon: SiNginx },
+  { name: 'Cloudflare', icon: SiCloudflare },
   { name: 'Tailwind CSS', icon: SiTailwindcss },
   { name: 'Firebase', icon: SiFirebase },
   { name: 'Vite', icon: SiVite },
@@ -96,6 +102,11 @@ export const skillIconMap: Record<string, IconType> = {
   Prisma: SiPrisma,
   GraphQL: SiGraphql,
   Docker: SiDocker,
+  Azure: VscAzure,
+  'Azure VM': VscAzure,
+  Nginx: SiNginx,
+  Cloudflare: SiCloudflare,
+  'Cloudflare R2': SiCloudflare,
   'GitHub Actions': SiGithubactions,
   GitHub: SiGithub,
   Firebase: SiFirebase,
